@@ -163,3 +163,5 @@ triplelift.com, 14127, RESELLER, 6c33edb13117fd86
 videoheroes.tv, 212499, RESELLER, 064bc410192443d8
 freewheel.tv, 741650, RESELLER
 odeeo.io, 118848844, RESELLER, 36cfd73091d5c3fc
+
+vungle.com, 6b093047824b51cafc14aa91, DIRECT, c107d686becd2d77
